@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Ayush Nandan</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
-
+<p align="center">
+  <img src="your_cool_intro.gif" alt="Intro GIF" width="100%">
+</p>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ayushnandan02&label=Profile%20views&color=0e75b6&style=flat" alt="ayushnandan02" /> </p>
 
 - 🔭 I’m currently working on **Patient Management System**
